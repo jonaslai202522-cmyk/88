@@ -129,8 +129,9 @@ footer{margin-top:32px;text-align:center;color:var(--text-3);font-size:13px}
   function chipEl(item, color, isQuick){
     var a=document.createElement("a");
     a.className = isQuick ? "qchip" : "chip";
-    a.href = item.url || "#";
-    a.target = "_blank"; a.rel = "noopener noreferrer";
+    // href 用 taobao:// 私有协议：浏览器无法打开网页，只能弹"打开淘宝"确认框唤起APP
+    a.href = item.url ? item.url.replace(/^https?:\/\//i, "taobao://") : "#";
+    a.rel = "noopener noreferrer";
     a.setAttribute("data-name", (item.name||"").toLowerCase());
     a.title = item.name + "\n" + item.url;
     var nm=document.createElement("span");
@@ -143,7 +144,7 @@ footer{margin-top:32px;text-align:center;color:var(--text-3);font-size:13px}
       nm.appendChild(sp);
     }
     a.appendChild(nm);
-    // 点击：链接走微信原生识别，由微信弹"打开淘宝"确认框唤起APP，不强行跳网页
+    // 点击：href 已是 taobao://，浏览器/微信只会弹"打开淘宝"确认框，绝不进入网页
     a.addEventListener("click", function(e){
       if(!item.url){ e.preventDefault(); toast("该入口暂无链接"); }
     });
