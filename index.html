@@ -143,11 +143,9 @@ footer{margin-top:32px;text-align:center;color:var(--text-3);font-size:13px}
       nm.appendChild(sp);
     }
     a.appendChild(nm);
-    // 点击：跳转原始淘宝/天猫链接，由微信识别为"打开淘宝"（不用 taobao:// 避免被识别成点淘）
+    // 点击：链接走微信原生识别，由微信弹"打开淘宝"确认框唤起APP，不强行跳网页
     a.addEventListener("click", function(e){
-      if(!item.url){ e.preventDefault(); toast("该入口暂无链接"); return; }
-      e.preventDefault();
-      window.location.href = item.url;
+      if(!item.url){ e.preventDefault(); toast("该入口暂无链接"); }
     });
     return a;
   }
