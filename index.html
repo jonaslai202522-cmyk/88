@@ -143,12 +143,11 @@ footer{margin-top:32px;text-align:center;color:var(--text-3);font-size:13px}
       nm.appendChild(sp);
     }
     a.appendChild(nm);
-    // 点击：只唤起淘宝APP（弹"打开淘宝应用"确认框），不自动打开网页
+    // 点击：跳转原始淘宝/天猫链接，由微信识别为"打开淘宝"（不用 taobao:// 避免被识别成点淘）
     a.addEventListener("click", function(e){
       if(!item.url){ e.preventDefault(); toast("该入口暂无链接"); return; }
       e.preventDefault();
-      var scheme = item.url.replace(/^https?:\/\//i, "taobao://");
-      window.location.href = scheme;
+      window.location.href = item.url;
     });
     return a;
   }
