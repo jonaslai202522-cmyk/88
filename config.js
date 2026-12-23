@@ -5,12 +5,15 @@ window.SITE_CONFIG = {
   sub: "红包 · 肥料 · 快速入口",
   footer: "每日更新 · 方便自己用",
   quick: { name: "快捷入口", items: [
-    {name:"芭芭农场",url:"https://m.taobao.com"},
-    {name:"购物车",url:"https://m.taobao.com"},
-    {name:"待付款",url:"https://m.taobao.com"},
-    {name:"肥料明细",url:"https://m.taobao.com"},
-    {name:"我的收获",url:"https://m.taobao.com"},
-    {name:"阳光兑换",url:"https://m.taobao.com"}
+    {name:"芭芭农场",url:"https://pages-fast.m.taobao.com/wow/z/hdwk/tmfarm/babanongchang?disableNav=YES&disableProgress=YES&x-ssr=true&activity_id=524052208&bxsign=tbkg1eS-5kIc3n5OqcHr2oKKcNxfo-q_0nS2Le9TpUENdhRd98dzRKscIrt4HhnZtOGE3TBVr0F_6UTNIAglDLAqJLMM5w0eW24rn3tFdwMKlkncVviklmFI5qjKO8B3zOA6eHXR2J2UO8rQCHQVkoTSQcUzeoCA4BoVlycVtzNPRbdt5y9t4yRyeR5bMapH6BC",color:""},
+    {name:"购物车",url:"https://main.m.taobao.com/cart/index.html?spm=a2141.7631565.tbshopmod-photo_retouch.20&directUrl=https%3A%2F%2Fmain.m.taobao.com%2Fcart%2Findex.html%3F%26spm%3Da2141.7631565.tbshopmod-photo_retouch.20%26spm%3Da2141.7631565.tbshopmod-photo_retouch.1&from=qianniuAndroid&version=9.8.565&ttid=700145%40tbsellerworkbench_android_9.8.565",color:""},
+    {name:"待付款",url:"https://web.m.taobao.com/app/tmall-wireless/tmall_farm_other/rewards?spm=farm.newfarm.c1.d1&directUrl=https%3A%2F%2Fweb.m.taobao.com%2Fapp%2Ftmall-wireless%2Ftmall_farm_other%2Frewards%3FdisableNav%3DYES%26spm%3Dfarm.newfarm.c1.d1%26spm%3Da2141.7631565.tbshopmod-photo_retouch.15%26spm%3Da2141.7631565.tbshopmod-photo_retouch.17%26spm%3Da2141.7631565.tbshopmod-photo_retouch.6&from=qianniuAndroid&disableNav=YES&version=9.8.565&ttid=700145%40tbsellerworkbench_android_9.8.565",color:""},
+    {name:"我的收获",url:"https://m.tb.cn/h.jp8JlqR",color:""},
+    {name:"阳光兑换",url:"https://web.m.taobao.com/app/tmall-wireless/tmall_farm_other/rewards?spm=farm.newfarm.c1.d1&directUrl=https%3A%2F%2Fweb.m.taobao.com%2Fapp%2Ftmall-wireless%2Ftmall_farm_other%2Frewards%3FdisableNav%3DYES%26spm%3Dfarm.newfarm.c1.d1%26spm%3Da2141.7631565.tbshopmod-photo_retouch.15%26spm%3Da2141.7631565.tbshopmod-photo_retouch.17%26spm%3Da2141.7631565.tbshopmod-photo_retouch.6&from=qianniuAndroid&disableNav=YES&version=9.8.565&ttid=700145%40tbsellerworkbench_android_9.8.565",color:""},
+    {name:"肥料明细",url:"https://pages.tmall.com/wow/z/hdwk/2021tmfarm/cH22kDWjGsMcJXHimzSM?path=detail&disableNav=YES",color:"pink"},
+    {name:"点淘元宝",url:"https://m.tb.cn/h.jp8DSMK",color:"pink"},
+    {name:"金豆夺金",url:"https://render.alipay.com/p/s/i/?scheme=alipays%3A%2F%2Fplatformapi%2Fstartapp%3FappId%3D20001003%26appClearTop%3Dfalse%26startMultApp%3DYES%26searchType%3Dunified%26actionSrc%3Dshare%26v2%3Dtrue%26frontCode%3DglobalSearchFront%26frontFeed%3Dtrue%26sugCode%3DglobalSearchSug%26sugFeed%3Dtrue%26resultCode%3DglobalSearchScene%26recordHistory%3Dtrue%26homeType%3Dglobal_home_birdnest%26keyword%3D%25E9%2587%2591%25E8%25B1%2586%25E5%25A4%25BA%25E5%25AE%259D%26queryWord%3D%25E9%2587%2591%25E8%25B1%2586%25E5%25A4%25BA%25E5%25AE%259D%26fxzjshareChinfo%3Dch_share__chsub_CopyLink%26chInfo%3Dch_share__chsub_CopyLink%26shareTimestamp%3D1798009248498%26apshareid%3Db73dbcbe-1823-4fc1-ae9b-9171dfcf9c21%26shareBizType%3DztokenV0_mZHiEwfE",sub:"10W肥料换1R",color:"pink"},
+    {name:"天猫超市",url:"https://m.tb.cn/h.jFgXdor",color:"pink"}
   ]},
   sections: [
     { name:"红包专区", items:[
@@ -21,7 +24,6 @@ window.SITE_CONFIG = {
       {name:"天天红包",url:"https://m.tb.cn/h.jwP2xMn",color:"red"},
       {name:"U选红包",url:"https://m.tb.cn/h.jvH0xQs",color:"red"},
       {name:"猫省钱",url:"https://m.tb.cn/h.jFgczxZ",color:"red"},
-      {name:"ZFB金豆夺金（10W肥料兑换1元现金）",url:"https://render.alipay.com/p/s/i/?scheme=alipays%3A%2F%2Fplatformapi%2Fstartapp%3FappId%3D20001003%26appClearTop%3Dfalse%26startMultApp%3DYES%26searchType%3Dunified%26actionSrc%3Dshare%26v2%3Dtrue%26frontCode%3DglobalSearchFront%26frontFeed%3Dtrue%26sugCode%3DglobalSearchSug%26sugFeed%3Dtrue%26resultCode%3DglobalSearchScene%26recordHistory%3Dtrue%26homeType%3Dglobal_home_birdnest%26keyword%3D%25E9%2587%2591%25E8%25B1%2586%25E5%25A4%25BA%25E5%25AE%259D%26queryWord%3D%25E9%2587%2591%25E8%25B1%2586%25E5%25A4%25BA%25E5%25AE%259D%26fxzjshareChinfo%3Dch_share__chsub_CopyLink%26chInfo%3Dch_share__chsub_CopyLink%26shareTimestamp%3D1797493941292%26apshareid%3Ddabc14db-86c9-4569-9800-6e2b5001ed17%26shareBizType%3DztokenV0_mZHiEwfE",color:"red"},
       {name:"福利直降",url:"https://m.tb.cn/h.jqmlbRU",color:"red"},
       {name:"直播红包",url:"https://m.tb.cn/h.jv8L6vh",color:"red"},
       {name:"拍拍乐",url:"https://m.taobao.com",color:""},
@@ -38,13 +40,13 @@ window.SITE_CONFIG = {
       {name:"秒杀红包1",url:"https://m.tb.cn/h.ju1Jawc",color:"pink"},
       {name:"秒杀红包2",url:"https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/tbms-cooperation/changeMind?x-ssr=true&forceThemis=true&disableNav=YES&x-preload=true&disableProgress=true&x-sec=wua&asac=2A24229CRW8AFXDCFEMN20&status_bar_transparent=true&uniInfoNumber=bzJJUzl3LXR1dms2bmhwVUdJRG94RFJ2WU9CUXRibXM",color:"pink"},
       {name:"秒杀红包3",url:"https://pages-fast.m.taobao.com/wow/z/app/ltao-fe/xsms-waitou-b/home",color:"pink"},
-      {name:"天猫一元",url:"https://m.tb.cn/h.ju1KsIy",color:"pink"}
+      {name:"天猫一元",url:"https://m.tb.cn/h.ju1KsIy",color:"red"}
     ]},
     { name:"肥料专区", items:[
       {name:"5W（5次）",url:"https://m.taobao.com",color:""},
       {name:"3万（3次最高13W）",url:"https://m.taobao.com",color:""},
       {name:"3万（3次过点淘，卡价格）",url:"https://m.taobao.com",color:""},
-      {name:"十万（10次过点点淘）",url:"https://m.taobao.com",color:""},
+      {name:"十万（10次过点点淘）",url:"https://ku.m.taobao.com/paipaile/result.html?disableNav=YES&status_bar_transparent=true&hdSecurity=1&k_use_porder=1&prismTrace=75081&activityId=100085&hd_from_id=100085&deliveryId=75081&sceneId=7980&from=mp_input&keyword=%E6%A1%83%E8%8A%B1%E9%83%8E",color:"red"},
       {name:"6.5万（5次）",url:"https://m.taobao.com",color:""},
       {name:"10万（10次）",url:"https://m.taobao.com",color:""},
       {name:"10万（10次）",url:"https://m.taobao.com",color:""},
